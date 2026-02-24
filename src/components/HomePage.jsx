@@ -74,7 +74,7 @@ function HomePage({ onLogin }) {
   return (
     <div className="home-page">
       <nav className="navbar">
-        <div className="logo">🎓 EduTrack</div>
+        <div className="logo">🎓 MyDigitalAura</div>
         <div className="nav-buttons">
           <button className="theme-toggle" onClick={toggleTheme}>
             {theme === 'dark' ? '☀️' : '🌙'}
